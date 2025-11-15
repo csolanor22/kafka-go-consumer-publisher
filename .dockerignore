@@ -1,0 +1,46 @@
+# Binarios
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+api
+
+# Archivos de test
+*.test
+*.out
+
+# Directorios de dependencias
+vendor/
+
+# Archivos de Go (necesarios para el build)
+# *.mod
+# *.sum
+
+# Git
+.git
+.gitignore
+
+# Docker
+Dockerfile
+.dockerignore
+docker-compose.yml
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentación
+*.md
+!README.md
+
+# Postman
+postman_collection.json
+
